@@ -9,11 +9,12 @@ Kelebihan Memakai Node.js
 6. Database NoSQL seperti MongoDB dan CouchDB mendukung langsung Javascript sehingga interfacing dengan database ini akan jauh lebih mudah.
 7. Node.js memakai V8 yang selalu mengikuti perkembangan standar ECMAScript (nama standar resmi dari JavaScript, Namun JavaScript yang lebih dikenal dalam implementasinya), sehingga tidak perlu ada kekhawatiran bahwa browser tidak mendukung fitur-fitur di Node.js.
 
+**ekosistem sistem operasi**
 - OS yang saya gunakan adalah windows 10  home 64 bit
 <img width="960" alt="01" src="https://user-images.githubusercontent.com/62319376/76924763-f4bef980-6909-11ea-88fe-61bb0a02c937.png"> .
 .
 
-- Langkah Langkah Instalasi NodeJS pada Windows yang saya gunakan (windows 10)
+**- Langkah Langkah Instalasi NodeJS pada Windows yang saya gunakan (windows 10 Home)**
 1. Download Node JS di website nodejs.org
 2. Pilih Windows yang anda gunakan (windows)
 3. Pilih Bit yang digunakan 32 bit or 64 bit
@@ -23,7 +24,7 @@ Kelebihan Memakai Node.js
 
 .
 
-- berikut cara penginstalan Node JS
+**- berikut cara penginstalan Node JS**
 1. pertama buka filenya yang sudah didownload lalu klik 2 kali pada NodeJS
 <img width="960" alt="11" src="https://user-images.githubusercontent.com/62319376/76925229-52a01100-690b-11ea-9f6a-4e1fcfabf7e0.png"> .
 
