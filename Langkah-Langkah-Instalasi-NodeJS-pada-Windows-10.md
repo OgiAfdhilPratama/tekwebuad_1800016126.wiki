@@ -16,9 +16,16 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 - berikut cara penginstalan Node JS
 <img width="960" alt="11" src="https://user-images.githubusercontent.com/62319376/76925229-52a01100-690b-11ea-9f6a-4e1fcfabf7e0.png">
-<img width="960" alt="12" src="https://user-images.githubusercontent.com/62319376/76925245-5af84c00-690b-11ea-8d56-e2c55aa870e8.png">
+
 <img width="960" alt="13" src="https://user-images.githubusercontent.com/62319376/76925274-73686680-690b-11ea-82f7-491e6c35d78e.png">
 <img width="960" alt="14" src="https://user-images.githubusercontent.com/62319376/76925283-7ebb9200-690b-11ea-9120-47211f1b34f5.png">
+<img width="960" alt="15" src="https://user-images.githubusercontent.com/62319376/76925327-ab6fa980-690b-11ea-8c49-7efb99eddb72.png">
+<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/76925553-74e65e80-690c-11ea-8350-55ad741e7a81.png">
+<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/76925559-77e14f00-690c-11ea-98f1-c50f44b900c5.png">
+<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/76925568-7ca60300-690c-11ea-8a20-f0559be89e8e.png">
+<img width="960" alt="19" src="https://user-images.githubusercontent.com/62319376/76925578-80d22080-690c-11ea-9f87-5ba99ba6683b.png">
+<img width="960" alt="20" src="https://user-images.githubusercontent.com/62319376/76925587-8596d480-690c-11ea-9352-18ecb656385e.png">
+
 
 
 
