@@ -19,31 +19,31 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 <img width="960" alt="11" src="https://user-images.githubusercontent.com/62319376/76925229-52a01100-690b-11ea-9f6a-4e1fcfabf7e0.png"> .
 
 2. klik next
-<img width="960" alt="13" src="https://user-images.githubusercontent.com/62319376/76925274-73686680-690b-11ea-82f7-491e6c35d78e.png">
+<img width="960" alt="13" src="https://user-images.githubusercontent.com/62319376/76925274-73686680-690b-11ea-82f7-491e6c35d78e.png"> .
 
 3. lalu centangkan pada i accept the therm lalu next
-<img width="960" alt="14" src="https://user-images.githubusercontent.com/62319376/76925283-7ebb9200-690b-11ea-9120-47211f1b34f5.png">
+<img width="960" alt="14" src="https://user-images.githubusercontent.com/62319376/76925283-7ebb9200-690b-11ea-9120-47211f1b34f5.png"> .
 
 4. kemudian tentukan filenya disimpan difolder 
-<img width="960" alt="15" src="https://user-images.githubusercontent.com/62319376/76925327-ab6fa980-690b-11ea-8c49-7efb99eddb72.png">
+<img width="960" alt="15" src="https://user-images.githubusercontent.com/62319376/76925327-ab6fa980-690b-11ea-8c49-7efb99eddb72.png"> .
 
 5. kemudian next
-<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/76925553-74e65e80-690c-11ea-8350-55ad741e7a81.png">
+<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/76925553-74e65e80-690c-11ea-8350-55ad741e7a81.png"> .
 
 6. kemudian next
-<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/76925559-77e14f00-690c-11ea-98f1-c50f44b900c5.png">
+<img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/76925559-77e14f00-690c-11ea-98f1-c50f44b900c5.png"> .
 
 7. kemudian klik install
-<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/76925568-7ca60300-690c-11ea-8a20-f0559be89e8e.png">
+<img width="960" alt="18" src="https://user-images.githubusercontent.com/62319376/76925568-7ca60300-690c-11ea-8a20-f0559be89e8e.png"> .
 
 8. tunggu beberapa saat
-<img width="960" alt="19" src="https://user-images.githubusercontent.com/62319376/76925578-80d22080-690c-11ea-9f87-5ba99ba6683b.png">
+<img width="960" alt="19" src="https://user-images.githubusercontent.com/62319376/76925578-80d22080-690c-11ea-9f87-5ba99ba6683b.png"> .
 
 9. apabila sudah selesai klik finish
-<img width="960" alt="20" src="https://user-images.githubusercontent.com/62319376/76925587-8596d480-690c-11ea-9352-18ecb656385e.png">
+<img width="960" alt="20" src="https://user-images.githubusercontent.com/62319376/76925587-8596d480-690c-11ea-9352-18ecb656385e.png"> .
 
 10. kemudian melihat, apakah instalan berhasil atau tidak, caranya buka cmd terlebih dahulu. lalu ketik node -v akan muncul versi nya . kemudian ketik npm -v 
-<img width="960" alt="hasil" src="https://user-images.githubusercontent.com/62319376/76925640-ab23de00-690c-11ea-846c-aaad2a4d489d.png">
+<img width="960" alt="hasil" src="https://user-images.githubusercontent.com/62319376/76925640-ab23de00-690c-11ea-846c-aaad2a4d489d.png"> .
 
 
 
