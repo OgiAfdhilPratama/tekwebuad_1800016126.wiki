@@ -37,8 +37,9 @@ Kelebihan Memakai Node.js
 4. kemudian tentukan filenya disimpan difolder 
 <img width="960" alt="15" src="https://user-images.githubusercontent.com/62319376/76925327-ab6fa980-690b-11ea-8c49-7efb99eddb72.png"> .
 
-5. kemudian next
-<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/76925553-74e65e80-690c-11ea-8350-55ad741e7a81.png"> .
+5. kemudian pilih add to PATH lalu next
+<img width="960" alt="16" src="https://user-images.githubusercontent.com/62319376/76927869-9a766680-6912-11ea-8c2e-7bc209e7672a.png"> .
+
 
 6. kemudian next
 <img width="960" alt="17" src="https://user-images.githubusercontent.com/62319376/76925559-77e14f00-690c-11ea-98f1-c50f44b900c5.png"> .
