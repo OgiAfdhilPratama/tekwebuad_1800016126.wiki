@@ -9,8 +9,9 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 2. Pilih Windows yang anda gunakan (windows)
 3. Pilih Bit yang digunakan 32 bit or 64 bit
 4. Download file NodeJs tersebut
-<img width="960" alt="03" src="https://user-images.githubusercontent.com/62319376/76925031-b6760a00-690a-11ea-8d68-0542d6e33fe7.png">
 5. Setelah selesai buka file hasil download tersebut
+<img width="960" alt="03" src="https://user-images.githubusercontent.com/62319376/76925031-b6760a00-690a-11ea-8d68-0542d6e33fe7.png">
+
 
 
 - berikut cara penginstalan Node JS
