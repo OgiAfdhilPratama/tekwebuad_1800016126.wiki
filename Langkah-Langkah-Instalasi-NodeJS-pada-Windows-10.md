@@ -45,6 +45,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 10. kemudian melihat, apakah instalan berhasil atau tidak, caranya buka cmd terlebih dahulu. lalu ketik node -v akan muncul versi nya . kemudian ketik npm -v 
 <img width="960" alt="hasil" src="https://user-images.githubusercontent.com/62319376/76925640-ab23de00-690c-11ea-846c-aaad2a4d489d.png"> .
 
+<img width="960" alt="21" src="https://user-images.githubusercontent.com/62319376/76926424-e7583e00-690e-11ea-88fa-df332a8bdb28.png">
 
 
 
