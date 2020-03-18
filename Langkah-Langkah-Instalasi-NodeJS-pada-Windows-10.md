@@ -6,6 +6,8 @@ Langkah Langkah Instalasi NodeJS pada Windows yang saya gunakan (windows 10)
 3. Pilih Bit yang digunakan 32 bit or 64 bit
 4. Download file NodeJs tersebut
 5. Setelah selesai buka file hasil download tersebut
+<img width="960" alt="12" src="https://user-images.githubusercontent.com/62319376/76923802-04890e80-6907-11ea-8b48-b294f335133f.png">
+
 
 
 
