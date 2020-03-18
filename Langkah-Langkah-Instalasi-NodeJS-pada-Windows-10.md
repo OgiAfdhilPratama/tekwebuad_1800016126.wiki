@@ -2,8 +2,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 - OS yang saya gunakan adalah windows 10 64 bit
 <img width="960" alt="01" src="https://user-images.githubusercontent.com/62319376/76924763-f4bef980-6909-11ea-88fe-61bb0a02c937.png">
-
-
+.
 
 -Langkah Langkah Instalasi NodeJS pada Windows yang saya gunakan (windows 10)
 1. Download Node JS di website nodejs.org
