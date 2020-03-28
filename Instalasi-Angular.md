@@ -24,10 +24,21 @@
 8.kemudian tunggu beberapa saat, sampai instalasi berhasil. dan lihat disana bertuliskan localhost:4200
 <img width="960" alt="1110" src="https://user-images.githubusercontent.com/62319376/77815778-11201a80-70f0-11ea-914a-f9d20e9a1896.png">
 
-9.lalu buka crome dan ketik localhost:4200
-<img width="960" alt="12" src="https://user-images.githubusercontent.com/62319376/77815913-33fefe80-70f1-11ea-8e96-b3026cad20f5.png">
+9.berhubung disini saya menggunakan folder yang berbeda, sebelumnya adalah teekweogi dan file baru saya adalah tekweb1800016126, jadi untuk tahap ini saya menggunakan file tekweb1800016126. dan selanjutnya adalah ketik localhost:4200 di browser
+<img width="960" alt="121" src="https://user-images.githubusercontent.com/62319376/77831503-20d84700-7162-11ea-9fe3-9e1f8dbd1215.png">
 
-10. lalu edit menggunakan sublime text pada htmlnya di folder tekweebogi>src seperti gambar dibawah ini
-<img width="960" alt="13" src="https://user-images.githubusercontent.com/62319376/77815915-382b1c00-70f1-11ea-9258-5ff25232999a.png">
-11. seperti ini hasilnya
-<img width="960" alt="14" src="https://user-images.githubusercontent.com/62319376/77815917-3bbea300-70f1-11ea-8100-0f5a3b7bf609.png">
+
+10. dan selanjutnya adalah kita membuat html baru dengan judul halaman-utama.html dan html ini akan menjadi localhost. yang awalnya adalah app.component.html. yang berisikan dibawah ini
+<img width="960" alt="122" src="https://user-images.githubusercontent.com/62319376/77831584-a5c36080-7162-11ea-930d-75ac4a754cba.png">
+
+
+11. selanjutnya jika sudah membuat halaman-utama.html, kita pergi ke app.component.ts menggunakan sublime text
+<img width="960" alt="123" src="https://user-images.githubusercontent.com/62319376/77831632-f33fcd80-7162-11ea-92c7-cc22c2c9a8d1.png">
+
+
+12. lalu kita ubah templerateur menjadi halaman-utama.html
+<img width="960" alt="124" src="https://user-images.githubusercontent.com/62319376/77831694-40bc3a80-7163-11ea-95a5-c86ace5cf756.png">
+
+13.lalu ketik localhost:4200
+<img width="960" alt="125" src="https://user-images.githubusercontent.com/62319376/77831752-8d077a80-7163-11ea-946a-cd18a357d6de.png">
+
